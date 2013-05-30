@@ -10,6 +10,8 @@ The label for the hyperlink is placed between the brackets "[]" then the link is
 ```
 
 #Headings
+Heading values are determined by the number of hash "#" symbols. A level 1 header would be one "#", level 2 "##", and level 3 "###"
+
 ```
 # H1
 ## H2
@@ -22,7 +24,9 @@ The label for the hyperlink is placed between the brackets "[]" then the link is
 #### H4	
 
 #Lists
+Lists can be ordered or unordered. It is possible to mix and match ordered and unordered lists.
 ##Numbered:
+Ordered lists just need to start with a number. GitHub wiki will substitute the correct in sequence number. 
 ```
 9.	mmm
 10.	nnnn
@@ -31,7 +35,8 @@ The label for the hyperlink is placed between the brackets "[]" then the link is
 9.	mmm
 10.	nnnn
 
-##Unordered lists can use *, -, or, + as symbols.
+##Unordered lists 
+Unordered lists can use *, -, or, + as symbols. It doesn't matter which as long as there exists a space between the symbol and the start of the list value.
 ```
 * a
 * b
