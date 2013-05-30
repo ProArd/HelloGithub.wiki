@@ -1,4 +1,7 @@
+The following is a short list of Markdown features that are handy to know when creating you're own documentation.
+
 #Linking to files.
+The label for the hyperlink is placed between the brackets "[]" then the link is placed between the parantheises "()" When linking external documents or images the full link can go inside. When linking to pages or files in the wiki the first portion of the entry needs to say "(wiki/" everything after that is a page name or filename completed by the last ")".
 
 ```
 [Link to remote site](http://github.com/proard)
