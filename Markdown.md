@@ -4,17 +4,25 @@ The following is a short list of Markdown features that are handy to know when c
 Code blocks are the best. Since we work with lot's of code using the three back ticks "```" to start a code block and closing a code block with matching three back ticks "```" makes it simple to add code into your documentation and examples. You can also specify the type of highlighting for your project. In the case of Aruino projects it c++, or c as the formating and coloring options. You can choose not to show highlight with "no-highlght".
 
 ```no-highlight
- ```c++
+ ```C++
  /*
  * Code goes here.
  */
+ void setup() {
+ }
+ void loop() {
+ }
  ```
 ```
 
 ```C++
- /*
- * Code goes here.
- */
+/*
+* Code goes here.
+*/
+void setup() {
+}
+void loop() {
+}
 ```
 
 #Linking to files.
