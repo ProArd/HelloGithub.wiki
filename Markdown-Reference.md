@@ -1,10 +1,10 @@
-SHA: f9bf52794286cd2acf664f8ffd7d7547c1b4dfea
+SHA:f9bf52794286cd2acf664f8ffd7d7547c1b4dfea
 
-ricklon
+User:ricklon
 
-ricklon@f9bf52794286cd2acf664f8ffd7d7547c1b4dfea
+User@SHA ref: ricklon@f9bf52794286cd2acf664f8ffd7d7547c1b4dfea
 
-#1
+#Num: #1
 
 ProArd/HelloGithub#1
 
