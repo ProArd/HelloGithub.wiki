@@ -80,6 +80,6 @@ Unordered lists can use *, -, or, + as symbols. It doesn't matter which as long 
 #Linking to Images
 Linking to images is just another version of linking. Except the brackets "[]" denote the alt text for the image. The the parentheses hold the link to the image. If the image is in your project you can hyperlink to the raw file. It is possible to add the image to your project wiki by checking out the project's GitHub wiki, adding an image, committing, and then pushing it back into your [GitHub project wiki](_access).
 ```
-![alt text](URL to file “Text to display”)
+![alt text](URL to image)
 ```
-![alt ProArduino Image](ProArduino.jpeg "Pro Arduino text")
+![alt ProArduino Image](ProArduino.jpeg)
