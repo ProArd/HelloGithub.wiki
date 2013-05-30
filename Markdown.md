@@ -1,6 +1,8 @@
 The following is a short list of Markdown features that are handy to know when creating you're own documentation.
 
 #Code Blocks
+Code blocks are the best. Since we work with lot's of code using the three back ticks "```" to start a code block and closing a code block with matching three back ticks "```" makes it simple to add code into your documentation and examples. You can also specify the type of highlighting for your project. In the case of Aruino projects it c++, or c as the formating and coloring options. You can choose not to show highlight with "no-highlght".
+
 ```no-highlight
  ```c++
  /*
@@ -13,7 +15,7 @@ The following is a short list of Markdown features that are handy to know when c
  /*
  * Code goes here.
  */
- ```
+```
 
 #Linking to files.
 The label for the hyperlink is placed between the brackets "[]" then the link is placed between the parantheises "()" When linking external documents or images the full link can go inside. When linking to pages or files in the wiki the first portion of the entry needs to say "(wiki/" everything after that is a page name or filename completed by the last ")".
