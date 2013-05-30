@@ -17,10 +17,22 @@
 
 #Lists
 ##Numbered:
+```
+9.	mmm
+10.	nnnn
+```
 9.	mmm
 10.	nnnn
 
 ##Unordered lists can use *, -, or, + as symbols.
+```
+* a
+* b
++ c
++ d
+- e
+- f
+```
 * a
 * b
 + c
@@ -28,9 +40,10 @@
 - e
 - f
 
-
 #Linking to Images
+```
 ![alt text](URL to file “Text to display”)
+```
 
 #Code Blocks
 ```C++
