@@ -33,6 +33,10 @@ The label for the hyperlink is placed between the brackets "[]" then the link is
 [Link to remote file]( https://github.com/ProArd/attinysecretknock/blob/master/ATtinySecretKnock/ATtinySecretKnock.ino)
 [Link to wiki files](wiki/TestLink)
 ```
+[Link to remote site](http://github.com/proard)
+[Link to remote file]( https://github.com/ProArd/attinysecretknock/blob/master/ATtinySecretKnock/ATtinySecretKnock.ino)
+[Link to wiki files](wiki/TestLink)
+
 
 #Headings
 Heading values are determined by the number of hash "#" symbols. A level 1 header would be one "#", level 2 "##", and level 3 "###"
