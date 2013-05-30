@@ -51,7 +51,7 @@
 
 #Code Blocks
 ```no-highlight
- ```C++
+ ```c++
  /*
  * Code goes here.
  */
