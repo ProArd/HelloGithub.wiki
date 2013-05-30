@@ -15,10 +15,20 @@
 10.	nnnn
 
 ##Unordered lists can use *, -, or, + as symbols.
+* a
+* b
++ c
++ d
+- e
+- f
+
 
 #Linking to Images
 ![alt text](URL to file “Text to display”)
 
 #Code Blocks
 ```C++
+/*
+* Code goes here.
+*/
 ```
