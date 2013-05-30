@@ -47,6 +47,7 @@
 ```
 ![alt text](URL to file “Text to display”)
 ```
+![alt ProArduino Image](URL to file “Text to display”)
 
 #Code Blocks
 ```no-highlight
@@ -56,3 +57,9 @@
  */
  ```
 ```
+
+```C++
+ /*
+ * Code goes here.
+ */
+ ```
