@@ -47,7 +47,7 @@
 ```
 ![alt text](URL to file “Text to display”)
 ```
-![alt ProArduino Image](URL to file “Text to display”)
+![alt ProArduino Image](ProArduino.jpeg)
 
 #Code Blocks
 ```no-highlight
