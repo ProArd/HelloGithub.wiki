@@ -49,8 +49,10 @@
 ```
 
 #Code Blocks
-```C++
-/*
-* Code goes here.
-*/
+```no-highlight
+ ```C++
+ /*
+ * Code goes here.
+ */
+ ```
 ```
