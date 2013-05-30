@@ -15,7 +15,7 @@ Code blocks are the best. Since we work with lot's of code using the three back 
  ```
 ```
 
-```C++
+```c
 /*
 * Code goes here.
 */
