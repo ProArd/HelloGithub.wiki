@@ -1,0 +1,1 @@
+To jest przykładowe repozytorium utworzone według opisu z książki Pro Arduino, rozdział 2.
