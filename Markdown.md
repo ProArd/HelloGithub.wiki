@@ -90,5 +90,3 @@ Linking to images is just another version of linking. Except the brackets "[]" d
 ![alt ProArduino Image](ProArduino.jpeg)
 ```
 ![alt ProArduino Image](ProArduino.jpeg)
-
-test
